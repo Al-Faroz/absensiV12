@@ -1,0 +1,68 @@
+/* ======================================================== */
+/* STYLE CUSTOM V12 - PATCH PURPLE ADMIN                    */
+/* ======================================================== */
+
+/* 1. RESET FONT */
+body {
+    font-family: 'Ubuntu', sans-serif;
+}
+
+/* 2. CARD OVERFLOW FIX */
+/* Wajib ada agar Dropdown Menu / Modal tidak terpotong di dalam Card */
+.card {
+    overflow: visible !important;
+}
+
+/* 3. LEGACY HELPER */
+/* Support kode view lama yang masih pakai float-right (di BS5 harusnya float-end) */
+.float-right {
+    float: right !important;
+}
+
+/* 4. NAVBAR MOBILE TOGGLE FIX */
+/* Memastikan tombol hamburger selalu di atas layer lain */
+.navbar-toggler {
+    z-index: 9999;
+}
+
+/* ======================================================== */
+/* FIX: MAIN CONTENT PADDING (MOBILE OPTIMIZED)             */
+/* ======================================================== */
+
+/* 1. Tampilan Desktop (Kita kecilkan sedikit biar muat banyak data) */
+/* Default template: 2.75rem (terlalu lebar) -> Kita ubah jadi 1.5rem */
+.content-wrapper {
+    padding: 1.5rem !important;
+}
+
+/* 2. Tampilan Mobile (Layar < 768px) - EKSTREM COMPACT */
+@media (max-width: 768px) {
+
+    /* Pangkas Padding Wrapper jadi tipis sekali (sekitar 8-10px kiri-kanan) */
+    .content-wrapper {
+        padding: 0.75rem 0.5rem !important;
+    }
+
+    /* Pangkas Margin Card agar tidak terlalu berjarak antar kotak */
+    .grid-margin {
+        margin-bottom: 1rem !important;
+    }
+
+    /* Kecilkan Font Judul Halaman di HP agar tidak makan tempat */
+    .page-header .page-title {
+        font-size: 1rem !important;
+    }
+
+    /* Card Body di HP seringkali paddingnya terlalu tebal (2.5rem), kita tipiskan */
+    .card .card-body {
+        padding: 1rem 1rem !important;
+        /* Atas-Bawah 1rem, Kiri-Kanan 1rem */
+    }
+
+    /* Perbaikan font size tabel di mobile agar tidak terlalu besar */
+    .table td,
+    .table th {
+        font-size: 0.85rem !important;
+        padding: 0.5rem 0.5rem !important;
+    }
+}

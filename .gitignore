@@ -1,0 +1,23 @@
+# Environment (RAHASIA - jangan pernah diupload!)
+.env
+
+# Composer dependencies (bisa di-install ulang)
+vendor/
+
+# Cache & Log CI-4
+writable/cache/*
+writable/logs/*
+writable/session/*
+writable/uploads/*
+!writable/.gitkeep
+
+# Upload temp
+public/uploads/*
+!public/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/

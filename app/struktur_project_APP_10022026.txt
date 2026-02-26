@@ -1,0 +1,247 @@
+=========================================== 
+STRUKTUR PROJECT - 10/02/2026 20.57.26,97 
+=========================================== 
+ 
+Folder PATH listing for volume Windows 10
+Volume serial number is 1A7F-AB06
+C:.
+|   .htaccess
+|   buat_tree.bat
+|   Common.php
+|   index.html
+|   struktur_project.txt
+|   
++---Config
+|   |   App.php
+|   |   Autoload.php
+|   |   Cache.php
+|   |   Constants.php
+|   |   ContentSecurityPolicy.php
+|   |   Cookie.php
+|   |   Cors.php
+|   |   CURLRequest.php
+|   |   Database.php
+|   |   DocTypes.php
+|   |   Email.php
+|   |   Encryption.php
+|   |   Events.php
+|   |   Exceptions.php
+|   |   Feature.php
+|   |   Filters.php
+|   |   ForeignCharacters.php
+|   |   Format.php
+|   |   Generators.php
+|   |   Honeypot.php
+|   |   Images.php
+|   |   Kint.php
+|   |   Logger.php
+|   |   Migrations.php
+|   |   Mimes.php
+|   |   Modules.php
+|   |   Optimize.php
+|   |   Pager.php
+|   |   Paths.php
+|   |   Publisher.php
+|   |   Routes.php
+|   |   Routing.php
+|   |   Security.php
+|   |   Services.php
+|   |   Session.php
+|   |   Toolbar.php
+|   |   UserAgents.php
+|   |   Validation.php
+|   |   View.php
+|   |   
+|   \---Boot
+|           development.php
+|           production.php
+|           testing.php
+|           
++---Controllers
+|   |   Auth.php
+|   |   Backup.php
+|   |   BaseController.php
+|   |   Home.php
+|   |   Signage.php
+|   |   
+|   +---Admin
+|   |   |   Backup.php
+|   |   |   Dashboard.php
+|   |   |   Log.php
+|   |   |   Users.php
+|   |   |   
+|   |   +---Mapping
+|   |   |       AnggotaKelas.php
+|   |   |       Pengajar.php
+|   |   |       WaliKelas.php
+|   |   |       
+|   |   +---Master
+|   |   |       Alamat.php
+|   |   |       Guru.php
+|   |   |       ImportSiswaLengkap.php
+|   |   |       Kelas.php
+|   |   |       Mapel.php
+|   |   |       Siswa.php
+|   |   |       TahunAjaran.php
+|   |   |       
+|   |   \---Settings
+|   |           Menu.php
+|   |           
+|   \---Guru
+|           Laporan.php
+|           Presensi.php
+|           Siswa.php
+|           
++---Database
+|   +---Migrations
+|   |       .gitkeep
+|   |       
+|   \---Seeds
+|           .gitkeep
+|           MasterSeeder.php
+|           
++---Filters
+|       .gitkeep
+|       RoleFilter.php
+|       
++---Helpers
+|       .gitkeep
+|       activity_helper.php
+|       app_helper.php
+|       
++---Language
+|   |   .gitkeep
+|   |   
+|   \---en
+|           Validation.php
+|           
++---Libraries
+|       .gitkeep
+|       
++---Models
+|       .gitkeep
+|       AnggotaKelasModel.php
+|       GuruModel.php
+|       KelasModel.php
+|       LogAktivitasModel.php
+|       MapelModel.php
+|       MappingWaliModel.php
+|       PresensiModel.php
+|       RefAlamatModel.php
+|       SiswaModel.php
+|       TahunAjaranModel.php
+|       UserMenuModel.php
+|       UserModel.php
+|       
++---Services
+|       AttendanceService.php
+|       ReportService.php
+|       
++---ThirdParty
+|       .gitkeep
+|       
+\---Views
+    |   welcome_message.php
+    |   
+    +---admin
+    |   +---backup
+    |   |       index.php
+    |   |       
+    |   +---dashboard
+    |   |   |   index.php
+    |   |   |   
+    |   |   \---role
+    |   |           _admin.php
+    |   |           _guru.php
+    |   |           _operator.php
+    |   |           _siswa.php
+    |   |           _wali_kelas.php
+    |   |           
+    |   +---log
+    |   |       index.php
+    |   |       
+    |   +---mapping
+    |   |   +---anggota_kelas
+    |   |   |       index.php
+    |   |   |       manage.php
+    |   |   |       
+    |   |   +---pengajar
+    |   |   |       index.php
+    |   |   |       
+    |   |   \---wali_kelas
+    |   |           index.php
+    |   |           
+    |   +---master
+    |   |   +---alamat
+    |   |   |       index.php
+    |   |   |       
+    |   |   +---guru
+    |   |   |       form.php
+    |   |   |       index.php
+    |   |   |       
+    |   |   +---kelas
+    |   |   |       index.php
+    |   |   |       
+    |   |   +---mapel
+    |   |   |       index.php
+    |   |   |       
+    |   |   +---siswa
+    |   |   |       form.php
+    |   |   |       form_import_lengkap.php
+    |   |   |       import.php
+    |   |   |       list_siswa.php
+    |   |   |       
+    |   |   \---tahun_ajaran
+    |   |           index.php
+    |   |           
+    |   +---settings
+    |   |   \---menu
+    |   |           index.php
+    |   |           Views-admin-settings-index.php
+    |   |           
+    |   \---users
+    |           index.php
+    |           views-admin-users-index.php
+    |           
+    +---auth
+    |       login.php
+    |       
+    +---errors
+    |   +---cli
+    |   |       error_404.php
+    |   |       error_exception.php
+    |   |       production.php
+    |   |       
+    |   \---html
+    |           debug.css
+    |           debug.js
+    |           error_400.php
+    |           error_404.php
+    |           error_exception.php
+    |           production.php
+    |           
+    +---guru
+    |   +---laporan
+    |   |       matrix.php
+    |   |       
+    |   +---presensi
+    |   |       form.php
+    |   |       index.php
+    |   |       Views-guru-presensi-index.php
+    |   |       
+    |   \---siswa
+    |           index.php
+    |           Views-guru-siswa-index.php
+    |           
+    +---layout
+    |       main.php
+    |       
+    +---partials
+    |       footer.php
+    |       navbar.php
+    |       scripts.php
+    |       sidebar.php
+    |       
+    \---public
+            signage.php
+            

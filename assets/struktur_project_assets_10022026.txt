@@ -1,0 +1,277 @@
+=========================================== 
+STRUKTUR PROJECT - 10/02/2026 20.58.19,99 
+=========================================== 
+ 
+Folder PATH listing for volume Windows 10
+Volume serial number is 1A7F-AB06
+C:.
+|   buat_tree.bat
+|   struktur_project.txt
+|   
++---custom
+|   +---css
+|   |       signage-style.css
+|   |       style-custom.css
+|   |       
+|   \---js
+|           script-custom.js
+|           
++---purple
+|   +---css
+|   |   |   style.css
+|   |   |   style.css.map
+|   |   |   
+|   |   \---maps
+|   |           style.css.map
+|   |           
+|   +---fonts
+|   |   \---Ubuntu
+|   |           Ubuntu-Bold.eot
+|   |           Ubuntu-Bold.ttf
+|   |           Ubuntu-Bold.woff
+|   |           Ubuntu-Bold.woff2
+|   |           Ubuntu-Light.eot
+|   |           Ubuntu-Light.ttf
+|   |           Ubuntu-Light.woff
+|   |           Ubuntu-Light.woff2
+|   |           Ubuntu-Medium.eot
+|   |           Ubuntu-Medium.ttf
+|   |           Ubuntu-Medium.woff
+|   |           Ubuntu-Medium.woff2
+|   |           Ubuntu-Regular.eot
+|   |           Ubuntu-Regular.ttf
+|   |           Ubuntu-Regular.woff
+|   |           Ubuntu-Regular.woff2
+|   |           
+|   +---images
+|   |   |   favicon.ico
+|   |   |   favicon.png
+|   |   |   FavIconLogoMtsn4.png
+|   |   |   logo-madrasah-mini.png
+|   |   |   logo-madrasah.png
+|   |   |   logo-mini.svg
+|   |   |   logo.svg
+|   |   |   logoMIS.svg
+|   |   |   logo_sekolah.png
+|   |   |   
+|   |   +---dashboard
+|   |   |       circle.png
+|   |   |       circle.svg
+|   |   |       img_1.jpg
+|   |   |       img_2.jpg
+|   |   |       img_3.jpg
+|   |   |       img_4.jpg
+|   |   |       
+|   |   +---faces
+|   |   |       face1.jpg
+|   |   |       face10.jpg
+|   |   |       face11.jpg
+|   |   |       face12.jpg
+|   |   |       face13.jpg
+|   |   |       face14.jpg
+|   |   |       face15.jpg
+|   |   |       face16.jpg
+|   |   |       face17.jpg
+|   |   |       face18.jpg
+|   |   |       face19.jpg
+|   |   |       face2.jpg
+|   |   |       face20.jpg
+|   |   |       face21.jpg
+|   |   |       face22.jpg
+|   |   |       face23.jpg
+|   |   |       face24.jpg
+|   |   |       face25.jpg
+|   |   |       face26.jpg
+|   |   |       face27.jpg
+|   |   |       face3.jpg
+|   |   |       face4.jpg
+|   |   |       face5.jpg
+|   |   |       face6.jpg
+|   |   |       face7.jpg
+|   |   |       face8.jpg
+|   |   |       face9.jpg
+|   |   |       
+|   |   +---faces-clipart
+|   |   |       pic-1.png
+|   |   |       pic-2.png
+|   |   |       pic-3.png
+|   |   |       pic-4.png
+|   |   |       
+|   |   \---sprites
+|   |           blue.png
+|   |           dark.png
+|   |           flag.png
+|   |           green.png
+|   |           jsgrid-icons.png
+|   |           red.png
+|   |           yellow.png
+|   |           
+|   +---js
+|   |       chart.js
+|   |       codemirror.js
+|   |       dashboard-dark.js
+|   |       dashboard.js
+|   |       file-upload.js
+|   |       hoverable-collapse.js
+|   |       jquery-file-upload.js
+|   |       jquery.cookie.js
+|   |       misc.js
+|   |       off-canvas.js
+|   |       select2.js
+|   |       settings.js
+|   |       todo.js
+|   |       todolist.js
+|   |       typeahead.js
+|   |       
+|   +---scss
+|   |   |   style.scss
+|   |   |   _dashboard.scss
+|   |   |   _demo.scss
+|   |   |   _fonts.scss
+|   |   |   _footer.scss
+|   |   |   _functions.scss
+|   |   |   _layouts.scss
+|   |   |   _misc.scss
+|   |   |   _navbar.scss
+|   |   |   _reset.scss
+|   |   |   _sidebar.scss
+|   |   |   _typography.scss
+|   |   |   _utilities.scss
+|   |   |   _variables.scss
+|   |   |   _vertical-wrapper.scss
+|   |   |   _widget-grid.scss
+|   |   |   
+|   |   +---components
+|   |   |       _badges.scss
+|   |   |       _bootstrap-progress.scss
+|   |   |       _breadcrumbs.scss
+|   |   |       _buttons.scss
+|   |   |       _cards.scss
+|   |   |       _checkbox-radio.scss
+|   |   |       _dropdown.scss
+|   |   |       _forms.scss
+|   |   |       _icons.scss
+|   |   |       _lists.scss
+|   |   |       _preview.scss
+|   |   |       _tables.scss
+|   |   |       _todo-list.scss
+|   |   |       
+|   |   +---landing-screens
+|   |   |       _auth.scss
+|   |   |       
+|   |   \---mixins
+|   |           _animation.scss
+|   |           _background.scss
+|   |           _badges.scss
+|   |           _blockqoute.scss
+|   |           _breadcrumbs.scss
+|   |           _buttons.scss
+|   |           _cards.scss
+|   |           _misc.scss
+|   |           _pagination.scss
+|   |           _popovers.scss
+|   |           _text.scss
+|   |           _tooltips.scss
+|   |           
+|   \---vendors
+|       +---bootstrap-datepicker
+|       |       bootstrap-datepicker.min.css
+|       |       bootstrap-datepicker.min.js
+|       |       
+|       +---chart.js
+|       |       Chart.min.js
+|       |       chart.umd.js
+|       |       
+|       +---codemirror
+|       |       ambiance.css
+|       |       codemirror.css
+|       |       codemirror.js
+|       |       javascript.js
+|       |       shell.js
+|       |       
+|       +---css
+|       |       vendor.bundle.base.css
+|       |       
+|       +---datatables-bs5
+|       |   +---css
+|       |   |       responsive.bootstrap5.min.css
+|       |   |       
+|       |   \---js
+|       |           dataTables.responsive.min.js
+|       |           responsive.bootstrap5.min.js
+|       |           
+|       +---font-awesome
+|       |   +---css
+|       |   |       font-awesome.min.css
+|       |   |       
+|       |   \---fonts
+|       |           fontawesome-webfont.eot
+|       |           fontawesome-webfont.svg
+|       |           fontawesome-webfont.ttf
+|       |           fontawesome-webfont.woff
+|       |           fontawesome-webfont.woff2
+|       |           FontAwesome.otf
+|       |           
+|       +---jquery-datatables
+|       |       jquery.dataTables.js
+|       |       jquery.dataTables.min.js
+|       |       
+|       +---jquery-file-upload
+|       |       jquery.uploadfile.min.js
+|       |       
+|       +---js
+|       |       bootstrap.min.js.map
+|       |       vendor.bundle.base.js
+|       |       
+|       +---mdi
+|       |   +---css
+|       |   |       materialdesignicons.min.css
+|       |   |       materialdesignicons.min.css.map
+|       |   |       
+|       |   \---fonts
+|       |           materialdesignicons-webfont.eot
+|       |           materialdesignicons-webfont.ttf
+|       |           materialdesignicons-webfont.woff
+|       |           materialdesignicons-webfont.woff2
+|       |           
+|       +---owl-carousel-2
+|       |       owl.carousel.min.css
+|       |       owl.carousel.min.js
+|       |       owl.theme.default.min.css
+|       |       owl.video.play.png
+|       |       
+|       +---pwstabs
+|       |       jquery.pwstabs.min.css
+|       |       jquery.pwstabs.min.js
+|       |       
+|       +---select2-bootstrap-theme
+|       |       select2-bootstrap-5-theme.min.css
+|       |       select2-bootstrap.min.css
+|       |       
+|       +---select2-bs5
+|       |       select2-bootstrap-5-theme.min.css
+|       |       select2-bootstrap.min.css
+|       |       select2.css
+|       |       select2.full.min.js
+|       |       select2.min.css
+|       |       select2.min.js
+|       |       
+|       +---sweetalert2
+|       |       sweetalert2.all.min.js
+|       |       
+|       +---ti-icons
+|       |   +---css
+|       |   |       themify-icons.css
+|       |   |       
+|       |   \---fonts
+|       |           themify.eot
+|       |           themify.svg
+|       |           themify.ttf
+|       |           themify.woff
+|       |           
+|       \---typeahead.js
+|               typeahead.bundle.min.js
+|               
+\---uploads
+    +---foto_guru
+    \---temp_import

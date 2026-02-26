@@ -1,0 +1,52 @@
+/* PEMBERSIHAN TOTAL: KITA GUNAKAN STYLE ASLI PURPLE */
+/* CSS ini hanya untuk animasi scroll tabel dan marquee */
+
+body {
+    /* Override font agar seragam jika perlu, tapi biarkan Purple menangani sisanya */
+    font-family: 'Ubuntu', sans-serif;
+    overflow: hidden;
+    /* Mencegah scroll window utama */
+}
+
+/* Animasi Scroll Otomatis */
+.scroll-viewport {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.scroll-content {
+    animation: scrollVertical 60s linear infinite;
+}
+
+/* Pause saat hover agar bisa dibaca */
+.scroll-viewport:hover .scroll-content {
+    animation-play-state: paused;
+}
+
+@keyframes scrollVertical {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-50%);
+    }
+}
+
+/* Animasi Kedip untuk ALFA */
+.blink-me {
+    animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Fix chart container */
+canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
